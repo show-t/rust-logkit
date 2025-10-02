@@ -1,0 +1,12 @@
+[package]
+name = "logkit"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+chrono = "0.4.42"
+dotenvy = "0.15.7"
+tracing = "0.1.41"
+tracing-appender = "0.2.3"
+tracing-subscriber = {version = "0.3.19", features = ["std", "fmt", "env-filter", "time", "local-time"]}
